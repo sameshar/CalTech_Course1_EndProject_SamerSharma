@@ -1,0 +1,58 @@
+<p>client-form works!</p>
+<hr>
+<p>*** Client-Form ***</p>
+<div class="all4divs client-form">
+   
+<form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
+ <table>
+  <tr>
+  <p>
+    <label for="firstname">First Name</label>
+    <input type="text" name="firstname" ngModel #fname="ngModel">
+  </p>
+ </tr>
+
+ <tr>
+  <p>
+    <label for="lastname">Last Name</label>
+    <input type="text" name="lastname" ngModel>
+  </p>
+</tr>
+
+  <tr>
+    <p>
+    <label for="companyname">Company Name</label>
+    <input type="text" name="companyname" ngModel>
+  </p>
+</tr>
+
+<tr>
+  <p>
+    <label for="email">Email </label>
+    <input type="text" id="email" name="email" ngModel>
+  </p>
+</tr>
+
+<tr>
+<p>
+    <label for="phonenumber">Phone Number</label>
+    <input type="text" name="phonenumber" ngModel>
+  </p>
+</tr>
+
+<tr>
+  <td>
+  <p>
+    <button class="button-submit" type="submit">Submit</button>
+  </p>
+</td>
+<td>
+    <p>
+    <button class="button-clear" type="reset">Clear</button>
+  </p>
+  </td>
+</tr>
+
+</table>
+</form>
+    </div>
