@@ -56,3 +56,18 @@
 </table>
 </form>
     </div>
+
+
+<p>client-list works!</p>
+
+<table *ngFor="let item of clientList; let i = index">
+    <tr>
+      <td> {{ i+1 }} </td>
+    <td> {{ item.companyname }} </td>
+    <td> {{ item.firstname }} </td>
+    <td> {{ item.lastname }} </td>
+    <td> {{ item.phonenumber }} </td>
+    <td> {{ item.emailnddress }} </td>
+    <td><input class="button-submit" type="button" value="Delete" (click)="removeItem(i)"></td>
+    </tr>
+</table>

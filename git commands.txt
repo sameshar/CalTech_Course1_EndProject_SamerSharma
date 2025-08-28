@@ -1,0 +1,19 @@
+*** Commit ***
+
+git commit -m  ""
+
+
+*** PUSH ***
+
+git push https://github.com/sameshar/CalTech_Course1_EndProject_SamerSharma.git master
+
+git push https://github.com/sameshar/CalTech_Course1_EndProject_SamerSharma.git master
+
+
+git push -u origin master
+
+*** Set Repo ***
+
+git remote add https://github.com/sameshar/CalTech_Course1_EndProject_SamerSharma.git
+
+

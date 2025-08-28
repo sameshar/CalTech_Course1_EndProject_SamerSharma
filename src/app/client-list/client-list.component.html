@@ -1,1 +1,12 @@
 <p>client-list works!</p>
+<p>{{ clientList1[0].companyname }}</p>
+
+<table *ngFor="let item of clientList1">
+    <tr>
+    <td> {{ item.companyname }} </td>
+    <td> {{ item.firstname }} </td>
+    <td> {{ item.lastname }} </td>
+    <td> {{ item.phonenumber }} </td>
+    <td> {{ item.emailnddress }} </td>
+    </tr>
+</table>
